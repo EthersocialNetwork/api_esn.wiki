@@ -1,8 +1,5 @@
-API 주소 : 
-https://api.esn.gonspool.com
-https://api.esnnode.org
+# POST - json-rpc 응답형태입니다.
 
-POST - json-rpc 응답형태
 - eth_getBlockByHash : Returns information about a block by hash.
 - eth_getTransactionByHash : Returns the information about a transaction requested by transaction hash.
 - eth_blockNumber : Returns the number of most recent block.
@@ -17,3 +14,13 @@ POST - json-rpc 응답형태
 - eth_getCode : 메타마스크 지원용,가스리밋계산같은곳에서 사용
 - net_listening : 클래식마이이더 지원용, 헬스체크용 api
 - web3_clientVersion : 현재 노드의 버전을 리턴, 에메랄드 지갑등에서 사용
+
+# 사용예제
+- 호출예제
+curl -H "Content-Type: application/json" -X POST https://api.esn.gonspool.com -d '{"jsonrpc":"2.0","method":"eth_blockNumber","params":[],"id":83}' 
+- 응답예제
+{"jsonrpc":"2.0", "id": 83 ,"result":"0x1fae9f"}
+
+#
+명령어에대한 자세한 설명은 https://github.com/ethereum/wiki/wiki/JSON-RPC 을 참조하세요
+
