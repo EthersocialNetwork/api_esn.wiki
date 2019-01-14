@@ -2,7 +2,7 @@
 ## 인터넷익스플로어 주소창에 입력하여 사용할 수 있습니다.
 - https://api.esn.gonspool.com/get_node/json/
 - https://api.esn.gonspool.com/get_node/rpc/
-- https://api.esn.gonspool.com/eth_getBlockByNumber/12345
+- https://api.esn.gonspool.com/eth_getBlockByNumber/0x12345
 - https://api.esn.gonspool.com/eth_blockNumber
 - https://api.esn.gonspool.com/token/erc20/balanceOf10/토큰의주소/확인할주소  
 - https://api.esn.gonspool.com/token/erc20/balanceOf16/토큰의주소/확인할주소
@@ -72,8 +72,8 @@ admin.addPeer("enode://f1f19b549d249efe694912b2131f02ffd2e4272aacc69a8ab66a9822a
 admin.addPeer("enode://f2c298eee215cefa930b5280e665a38b2706be3120c302b9fcb48dc7d3ceba3a3e7bac354dccbbcbc3bfd177882b0d5498f36833dfcd5674225adb19dd04ec3a@52.231.74.146:50505");
 ```
 
-## https://api.esn.gonspool.com/eth_getBlockByNumber/12345
- - 12345 블럭번호에 대한 블럭정보를 리턴 
+## https://api.esn.gonspool.com/eth_getBlockByNumber/0x12345
+ - 0x12345 블럭번호에 대한 블럭정보를 리턴 (입력값은 16진수 입니다. )
 ```{
     "jsonrpc": "2.0",
     "id": 1544078867,
