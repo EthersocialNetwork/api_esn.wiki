@@ -14,6 +14,7 @@
 - eth_getCode : 메타마스크 지원용,가스리밋계산같은곳에서 사용
 - net_listening : 클래식마이이더 지원용, 헬스체크용 api
 - web3_clientVersion : 현재 노드의 버전을 리턴, 에메랄드 지갑등에서 사용
+- eth_chainId : 응답 -> {"jsonrpc":"2.0", "id": 83 ,"result":"0x797e"}
 
 # 사용예제
 - 호출예제
